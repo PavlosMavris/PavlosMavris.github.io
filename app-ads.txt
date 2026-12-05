@@ -1,5 +1,5 @@
 # app-ads.txt for Wingfront: Space Shooter (Pavlos Mavris)
-# Sellers authorised to sell ads in the game: AdMob, with AppLovin and Unity Ads bidding through AdMob mediation.
+# Sellers authorised to sell ads in the game: AdMob, with Unity Ads bidding through AdMob mediation.
 
 # Google AdMob
 google.com, pub-2323493558121197, DIRECT, f08c47fec0942fa0
